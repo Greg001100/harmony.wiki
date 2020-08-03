@@ -12,7 +12,6 @@
 | GET | /sign-up | Sign-up form modal |
 
 ## API Reference
-### Users
 
 | Method | URL | Desc. |
 |:------:|:---:| :----:|
