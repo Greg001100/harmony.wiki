@@ -14,7 +14,7 @@ Harmony, a Discord clone, is a web app that will allow users to create an accoun
 - Each server can have multiple chat channels
 - The server creator can invite or kick other users from the server
 - The server creator can delete any message in their own server
-- Servers will have a list of members
+- Servers will have a list of members, active members will be at the top of the list.
 
 ### Chat channels
 - The chat channels will facilitate live chat, set up with webSockets
