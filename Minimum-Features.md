@@ -5,7 +5,6 @@ Harmony, a Discord clone, is a web app that will allow users to create an accoun
 
 ### User Experience
 - Users will sign up with an email/password/username, and once logged in their session will persist until logging out.
-- Users will be able to upload a profile picture
 - Once logged in, users can add friends, create servers with custom chat channels, invite others to their server, and direct message other users
 - Users will be able to easily navigate through their servers and associated chat channels.
 
